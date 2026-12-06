@@ -248,9 +248,11 @@ Contributed to front-end development and learned professional team workflows.
 
 ## `06` &nbsp;Tech stack
 
-<p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,html,css&perline=8" alt="Frontend: React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS, HTML, CSS" /><br /> <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,php,wordpress,postgres,prisma&perline=8" alt="Backend and CMS: Node.js, NestJS, Express, Laravel, PHP, WordPress, PostgreSQL, Prisma" /><br /> <img src="https://skillicons.dev/icons?i=mongodb,supabase,firebase,docker,git,github,vercel&perline=8" alt="Data and tools: MongoDB, Supabase, Firebase, Docker, Git, GitHub, Vercel" /><br /> <img src="https://skillicons.dev/icons?i=aws,figma,postman&perline=8" alt="AWS, Figma, Postman" /></p>
+<p align="center"><sub>LANGUAGES AND FRONTEND</sub><br /><img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vite,redux,tailwind,bootstrap,materialui,vue,flutter,dart&perline=8" alt="Languages and frontend: HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Vite, Redux, Tailwind CSS, Bootstrap, Material UI, Vue, Flutter, Dart" /><br />
+<sub>BACKEND AND DATA</sub><br /><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,php,py,rust,tauri,postgres,mysql,mongodb,sqlite,redis,prisma,supabase,firebase&perline=8" alt="Backend and data: Node.js, Express, NestJS, Laravel, PHP, Python, Rust, Tauri, PostgreSQL, MySQL, MongoDB, SQLite, Redis, Prisma, Supabase, Firebase" /><br />
+<sub>CMS, DEVOPS AND TOOLS</sub><br /><img src="https://skillicons.dev/icons?i=wordpress,docker,githubactions,git,github,vercel,cloudflare,aws,linux,bash,selenium,sklearn,figma,postman,vscode&perline=8" alt="CMS, DevOps and tools: WordPress, Docker, GitHub Actions, Git, GitHub, Vercel, Cloudflare, AWS, Linux, Bash, Selenium, scikit-learn, Figma, Postman, VS Code" /></p>
 
-<p align="center"><sub>Also: React Native · Shadcn UI · Radix UI · MUI · Bootstrap · Framer Motion · GSAP · TanStack Query · Zustand · Redux Toolkit · RTK Query · React Hook Form · Zod · Yup · Axios · next-intl / i18next · Mapbox GL · MapLibre · Leaflet · Highcharts · ECharts · Recharts · Konva · React Flow · Inertia.js · OpenSearch · Elementor · Stripe · Pusher</sub></p>
+<p align="center"><sub>Also: React Native · Shadcn UI · Radix UI · Framer Motion · GSAP · TanStack Query · Zustand · RTK Query · React Hook Form · Zod · Yup · Axios · next-intl / i18next · Mapbox GL · MapLibre · Leaflet · Highcharts · ECharts · Recharts · Konva · React Flow · Inertia.js · OpenSearch · Elementor · Stripe · Pusher</sub></p>
 
 ## `07` &nbsp;Activity
 
