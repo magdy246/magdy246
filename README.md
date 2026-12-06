@@ -130,7 +130,7 @@ Intensive full-stack program building complete web applications with React, Next
 Contributed to front-end development and learned professional team workflows.
 
 - Built responsive UI components with React, Tailwind CSS and Bootstrap 5.
-- Practised Agile delivery, code reviews and Git branching in a team of 5 developers.
+- Practised Agile delivery in 1–2 week sprints, with code reviews and Git branching, in a team of 5 developers.
 
 `HTML` `CSS` `JavaScript` `React` `Tailwind CSS` `Bootstrap 5` `Git`
 </details>
