@@ -137,8 +137,8 @@ Contributed to front-end development and learned professional team workflows.
 
 <sub>EDUCATION &amp; CERTIFICATIONS</sub>
 
-- **B.Sc. in Computer Science** · Faculty of Science, Damanhour University &nbsp;<code>2021 - 2025</code>
-- **Full-Stack Node.js Diploma** · Route Academy &nbsp;<code>2024 - 2025</code>
+- **B.Sc. in Computer Science** · Faculty of Science, Damanhour University &nbsp;<code>2021 – 2025</code>
+- **Full-Stack Node.js Diploma** · Route Academy &nbsp;<code>2024 – 2025</code>
 
 ## `04` &nbsp;Selected work
 
@@ -157,6 +157,7 @@ Contributed to front-end development and learned professional team workflows.
       <a href="https://www.magdyaboelnour.me/projects/gym-captain"><img src="./assets/projects/gym-captain.webp" width="100%" alt="Gym Captain homepage" /></a>
       <h4>Gym Captain <sub><code>Desktop App &amp; SaaS · 2026</code></sub></h4>
       Offline-first gym management system with licensing and online sales.<br />
+      <sub><b>Results:</b> Installers for 5 OS targets built by GitHub Actions; Arabic (RTL) and English; Ed25519-signed licences with a 14-day trial.</sub><br />
       <sub>Tauri 2 · Rust · SQLite · React · TypeScript · Vite · Tailwind CSS</sub><br />
       <sub><a href="https://www.magdyaboelnour.me/projects/gym-captain">Case study</a> · <a href="https://www.getgymcaptain.com">Live site</a></sub>
     </td>
@@ -173,6 +174,7 @@ Contributed to front-end development and learned professional team workflows.
       <a href="https://www.magdyaboelnour.me/projects/abbey-lift-trucks"><img src="./assets/projects/abbey-lift-trucks.webp" width="100%" alt="Abbey Lift Trucks homepage" /></a>
       <h4>Abbey Lift Trucks <sub><code>WordPress · 2026</code></sub></h4>
       Forklift hire, sales and servicing website.<br />
+      <sub><b>Results:</b> Lighthouse SEO 100 on all 37 pages, Accessibility 100 on 36 of 37, desktop layout shift (CLS) cut from 0.281 to 0, and 529 images converted to WebP (18 MB saved).</sub><br />
       <sub>WordPress · Elementor Pro · Rank Math · JSON-LD · Lighthouse · axe-core · Puppeteer</sub><br />
       <sub><a href="https://www.magdyaboelnour.me/projects/abbey-lift-trucks">Case study</a> · <a href="https://demo.abbeylifttrucks.co.uk/">Live site</a></sub>
     </td>
