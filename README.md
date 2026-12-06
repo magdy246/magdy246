@@ -24,6 +24,8 @@
 
 I'm a **Full-Stack Web Developer** with a frontend focus. I build products where careful interface design meets reliable engineering: geospatial intelligence dashboards, SaaS platforms, bilingual (Arabic/English) learning apps, B2B marketplaces and fast WordPress business sites.
 
+I also build and run my own product, **[Gym Captain](https://www.getgymcaptain.com)**: an offline-first gym management app with the website that sells and licenses it.
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -79,6 +81,7 @@ Designing and shipping production websites and web apps for clients in the UK an
 - **PointsXpert**: GRMS design platform with a canvas layout editor and automatic BOQ export
 - **eStockeh**: B2B marketplace with AI-assisted product search
 - **Baah Land** and **SCECL**: fast, SEO-focused UK business websites
+- **Gym Captain** (my own product): offline-first desktop gym management app with online licensing and sales
 - A stealth project for Egypt's car market (see above)
 
 `Next.js` `React` `TypeScript` `Laravel` `Inertia.js` `NestJS` `PostgreSQL` `Supabase` `WordPress`
@@ -111,6 +114,20 @@ REST APIs with Node.js, Express and MongoDB (JWT, Stripe), and React dashboards 
       <h3>Polimapper <sub><code>SaaS Platform · 2026</code></sub></h3>
       Geospatial intelligence platform for public-affairs teams: interactive maps, stakeholder tools, a page builder and role-based dashboards.<br />
       <sub>React · TypeScript · Mapbox GL · MapLibre · Highcharts · Zustand · TanStack Query</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.getgymcaptain.com"><img src="./assets/projects/gym-captain.webp" width="100%" alt="Gym Captain homepage" /></a>
+      <h4>Gym Captain <sub><code>Desktop App &amp; SaaS · own product</code></sub></h4>
+      Offline-first gym management in Arabic and English, sold and licensed through its own website.<br />
+      <sub>Tauri 2 · Rust · SQLite · React · Next.js · Supabase</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mekahufn.com"><img src="./assets/projects/mekahufn.webp" width="100%" alt="mekahufn pre-launch page" /></a>
+      <h4>mekahufn <sub><code>Marketplace · pre-launch</code></sub></h4>
+      Car marketplace for Egypt: buyers send private requests, and the seller's number stays hidden until they accept.<br />
+      <sub>Next.js · NestJS · PostgreSQL · OpenSearch · Docker · Caddy</sub>
     </td>
   </tr>
   <tr>
