@@ -67,9 +67,9 @@ Building the Polimapper geospatial intelligence platform, a React and TypeScript
 - Built admin and client workflows for stakeholder management, project dashboards, map templates, data tools and client/admin settings.
 - Developed interactive Mapbox / MapLibre map layers and geospatial visualisations, plus Highcharts and ECharts analytics views.
 - Delivered a drag-and-drop page builder with custom widgets, and campaign / e-action management for advocacy teams.
-- Implemented authentication guards, role-based routing, and reusable form, table, filter and upload components with React Hook Form and Zod.
+- Implemented auth guards, role-based routing and reusable form, table, filter and upload components (React Hook Form, Zod).
 - Build and maintain the company's WordPress websites with Elementor, custom themes, PHP and CSS.
-- Improve SEO, performance, accessibility and best practices across the web platform and WordPress sites: technical and on-page SEO, Core Web Vitals, image and asset optimisation, WCAG 2.2 AA fixes and Lighthouse audits.
+- Improve SEO, performance and accessibility across the platform and WordPress sites: Core Web Vitals, asset optimisation, WCAG 2.2 AA fixes and Lighthouse audits.
 
 `React.js` `TypeScript` `Vite` `Tailwind CSS` `Shadcn UI` `Zustand` `TanStack Query` `React Router` `Mapbox GL` `MapLibre` `Leaflet` `Highcharts` `ECharts` `Craft.js` `React Hook Form` `Zod` `AWS Amplify` `WordPress` `Elementor` `PHP` `Technical SEO` `Core Web Vitals` `Lighthouse` `WCAG 2.2`
 </details>
@@ -82,12 +82,12 @@ Building the Polimapper geospatial intelligence platform, a React and TypeScript
 
 Designing and shipping production websites and web apps for clients in the UK and the Middle East, from the first Figma frame to deployment.
 
-- UniHome Academy: bilingual (Arabic/English) online English-learning platform built with Next.js 16, React 19 and a Laravel 10 API, including booking calendars, real-time notifications and an admin panel.
+- UniHome Academy: bilingual (Arabic/English) English-learning platform on Next.js 16, React 19 and a Laravel 10 API, with booking calendars, real-time notifications and an admin panel.
 - PointsXpert: GRMS design platform with a canvas-based room-layout editor, automatic BOQ generation and Excel/PDF export, built with Next.js, Supabase, Konva and AG Grid.
 - eStockeh: B2B marketplace for ELV, ICT and mechanical components with AI-assisted product search.
 - Baah Land (Laravel, Inertia.js, React) and SCECL (WordPress, Elementor): fast, SEO-focused UK business websites.
 - Stealth project: building, end to end, a marketplace platform set to change how cars are bought and sold in Egypt (web, API, search and admin).
-- On every project: technical SEO, performance tuning for Core Web Vitals, accessibility (WCAG 2.2 AA) and Lighthouse best-practice audits before launch.
+- Every project ships with technical SEO, Core Web Vitals tuning, WCAG 2.2 AA accessibility and Lighthouse audits.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Shadcn UI` `TanStack Query` `Zustand` `Redux Toolkit` `next-intl` `Laravel` `Inertia.js` `Supabase` `NestJS` `PostgreSQL` `OpenSearch` `WordPress` `Elementor`
 </details>
