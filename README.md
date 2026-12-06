@@ -116,7 +116,7 @@ Built the corporate website for PioneerTecsa, an industrial engineering and cons
 Intensive full-stack program building complete web applications with React, Next.js, Node.js and MongoDB.
 
 - Built REST APIs with Node.js, Express and MongoDB, including JWT authentication and Stripe payments.
-- Built e-commerce and dashboard front ends with React, Redux Toolkit, RTK Query and React Query.
+- Built 20 projects during the program, including e-commerce and dashboard front ends with React, Redux Toolkit, RTK Query and React Query.
 
 `React` `Next.js` `Node.js` `Express` `MongoDB` `JWT` `Redux Toolkit` `RTK Query` `Tailwind CSS`
 </details>
@@ -130,7 +130,7 @@ Intensive full-stack program building complete web applications with React, Next
 Contributed to front-end development and learned professional team workflows.
 
 - Built responsive UI components with React, Tailwind CSS and Bootstrap 5.
-- Practised Agile delivery, code reviews and Git branching in a team setting.
+- Practised Agile delivery, code reviews and Git branching in a team of 5 developers.
 
 `HTML` `CSS` `JavaScript` `React` `Tailwind CSS` `Bootstrap 5` `Git`
 </details>
