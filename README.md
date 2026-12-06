@@ -132,58 +132,58 @@ REST APIs with Node.js, Express and MongoDB (JWT, Stripe), and React dashboards 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://demo.abbeylifttrucks.co.uk/"><img src="./assets/projects/abbey-lift-trucks.webp" width="100%" alt="Abbey Lift Trucks homepage" /></a>
+      <h4>Abbey Lift Trucks <sub><code>WordPress</code></sub></h4>
+      Forklift hire, sales and servicing site in Plymouth, UK: led technical SEO and WCAG 2.2 AA accessibility across all 37 pages.<br />
+      <sub>WordPress · Elementor Pro · Rank Math · JSON-LD · Lighthouse · axe-core</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://unihome-academy.com/"><img src="./assets/projects/unihome-academy.webp" width="100%" alt="UniHome Academy homepage" /></a>
       <h4>UniHome Academy <sub><code>EdTech</code></sub></h4>
       Bilingual online English academy: teacher booking, packages, real-time notifications.<br />
       <sub>Next.js 16 · React 19 · next-intl · Pusher · Laravel 10</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://www.pointsxpert.com/"><img src="./assets/projects/points-xpert.webp" width="100%" alt="PointsXpert homepage" /></a>
       <h4>PointsXpert <sub><code>SaaS Platform</code></sub></h4>
       GRMS design platform: canvas room layouts, instant BOQ, Excel/PDF export.<br />
       <sub>Next.js · Supabase · Konva · React Flow · AG Grid</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://www.estockeh.com/"><img src="./assets/projects/estockeh.webp" width="100%" alt="eStockeh homepage" /></a>
       <h4>eStockeh <sub><code>Marketplace</code></sub></h4>
       AI-powered B2B marketplace for ELV, ICT and mechanical components.<br />
       <sub>Next.js · TypeScript · Tailwind CSS · shadcn/ui</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://baahland.com/"><img src="./assets/projects/baahland.webp" width="100%" alt="Baah Land homepage" /></a>
       <h4>Baah Land <sub><code>Website + Shop</code></sub></h4>
       Website and shop for an independent animal sanctuary in Devon.<br />
       <sub>Laravel · Inertia.js · React · Tailwind CSS</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://scecl.co.uk/"><img src="./assets/projects/scecl.webp" width="100%" alt="SCECL homepage" /></a>
       <h4>SCECL <sub><code>WordPress</code></sub></h4>
       Lead-generating site for a UK electrical contractor with local-SEO pages.<br />
       <sub>WordPress · Elementor · PHP · Local SEO</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://plumpclinics.com/"><img src="./assets/projects/plump.webp" width="100%" alt="Plump Clinics homepage" /></a>
       <h4>Plump Clinics <sub><code>Healthcare</code></sub></h4>
       Clinic operations: patient booking, treatments and dashboards.<br />
       <sub>React · Inertia.js · Laravel · shadcn/ui</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://www.medeucare.com/"><img src="./assets/projects/medeucare.webp" width="100%" alt="Medeucare homepage" /></a>
       <h4>Medeucare <sub><code>Healthcare</code></sub></h4>
       Connects international patients with European healthcare providers.<br />
       <sub>React · Inertia.js · Laravel · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://gym-front-v2.vercel.app"><img src="./assets/projects/gym.webp" width="100%" alt="Gym Platform homepage" /></a>
-      <h4>Gym Platform <sub><code>Web App</code></sub></h4>
-      Fitness management with member and trainer dashboards.<br />
-      <sub>Next.js · Redux Toolkit · React Query · ASP.NET</sub>
     </td>
   </tr>
 </table>
